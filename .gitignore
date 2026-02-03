@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+
+# IntelliJ IDEA
+.idea/
+
